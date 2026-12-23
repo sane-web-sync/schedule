@@ -1,0 +1,151 @@
+{
+  "sourceUrl": "https://ken.ieice.org/ken/program/index.php?instsoc=IEICE-B&tgid=IEICE-SANE&lang=eng",
+  "updatedAt": "2026-12-23 22:34 JST",
+  "fiscalYear": "FY2026",
+  "events": [
+    {
+      "date": "Wed, Jun 17, 2026",
+      "startDate": "2026-06-17",
+      "venueName": "Information Technology R&D Center, MITSUBISHI Electric Corp.",
+      "venueFull": "Information Technology R&D Center, MITSUBISHI Electric Corp. (Kanagawa, Online) (Primary: On-site, Secondary: Online)",
+      "venueUrl": "https://www.mitsubishielectric.co.jp/corporate/randd/laboratory/information_technology/index.html",
+      "theme": "Radar, Tracking, EW Technologies and general",
+      "cosponsor": "",
+      "cosponsorType": "",
+      "cosponsors": [],
+      "deadline": "Mon, Apr 13",
+      "isDeadlineClosed": true,
+      "status": "closed",
+      "links": [
+        {
+          "label": "Detailed Info.",
+          "url": "https://www.ieice.org/cs/sane/jpn/202606_shortpaper_poster.pdf"
+        },
+        {
+          "label": "Adv. Program",
+          "url": "https://ken.ieice.org/ken/program/index.php?tgs_regid=d1a071aaf264b30a8f74f8f135709a3b6fd2cb85933ffbc531626f762e579613&tgid=IEICE-SANE&lang=eng"
+        },
+        {
+          "label": "Registration Fee",
+          "url": "https://ken.ieice.org/ken/user/index.php?cmd=participation&tgs_regid=d1a071aaf264b30a8f74f8f135709a3b6fd2cb85933ffbc531626f762e579613&lang=eng"
+        }
+      ]
+    },
+    {
+      "date": "Wed, Jul 22, 2026 - Fri, Jul 24",
+      "startDate": "2026-07-22",
+      "venueName": "Kobe Port Oasis",
+      "venueFull": "Kobe Port Oasis (Hyogo, Online) (Primary: On-site, Secondary: Online)",
+      "venueUrl": "http://www.kobeportoasis.jp/",
+      "theme": "Remote sensing, Sattelite Communication, Radio propagation, Antennas and Propagation",
+      "cosponsor": "SAT, AP (Joint)",
+      "cosponsorType": "",
+      "cosponsors": [
+        {
+          "code": "SAT",
+          "fullName": "Technical Committee on Satellite Telecommunications",
+          "hpUrl": "https://ken.ieice.org/ken/program/index.php?tgid=IEICE-SAT&lang=eng",
+          "kenUrl": "https://ken.ieice.org/ken/program/index.php?tgid=IEICE-SAT&lang=eng"
+        },
+        {
+          "code": "AP",
+          "fullName": "Technical Committee on Antennas and Propagation",
+          "hpUrl": "https://ken.ieice.org/ken/program/index.php?tgid=IEICE-AP&lang=eng",
+          "kenUrl": "https://ken.ieice.org/ken/program/index.php?tgid=IEICE-AP&lang=eng"
+        }
+      ],
+      "deadline": "Wed, May 13",
+      "isDeadlineClosed": true,
+      "status": "closed",
+      "links": [
+        {
+          "label": "Adv. Program",
+          "url": "https://ken.ieice.org/ken/program/index.php?tgs_regid=cdbbfcfcc68d48a52f417d9f56e4b76e2cc9429377bff082fc7be64c430ccfa1&tgid=IEICE-SANE&lang=eng"
+        },
+        {
+          "label": "Registration Fee",
+          "url": "https://ken.ieice.org/ken/user/index.php?cmd=participation&tgs_regid=cdbbfcfcc68d48a52f417d9f56e4b76e2cc9429377bff082fc7be64c430ccfa1&lang=eng"
+        }
+      ]
+    },
+    {
+      "date": "Thu, Oct 15, 2026 - Fri, Oct 16",
+      "startDate": "2026-10-15",
+      "venueName": "JAXA Sagamihara Campus",
+      "venueFull": "JAXA Sagamihara Campus (Kanagawa, Online) (Primary: On-site, Secondary: Online)",
+      "venueUrl": "https://global.jaxa.jp/about/centers/sagamihara/index.html",
+      "theme": "Satellite Technologies, Space Science and Applications, and generals",
+      "cosponsor": "",
+      "cosponsorType": "",
+      "cosponsors": [],
+      "deadline": "Fri, Aug 14",
+      "isDeadlineClosed": true,
+      "status": "closed",
+      "links": [
+        {
+          "label": "Adv. Program",
+          "url": "https://ken.ieice.org/ken/program/index.php?tgs_regid=890d76105aad9ddff6ac771610b0229240bb86e2ff50da05a57d403005c6cfd5&tgid=IEICE-SANE&lang=eng"
+        },
+        {
+          "label": "Registration Fee",
+          "url": "https://ken.ieice.org/ken/user/index.php?cmd=participation&tgs_regid=890d76105aad9ddff6ac771610b0229240bb86e2ff50da05a57d403005c6cfd5&lang=eng"
+        }
+      ]
+    },
+    {
+      "date": "Thu, Dec 17, 2026 - Fri, Dec 18",
+      "startDate": "2026-12-17",
+      "venueName": "Hiroshima City University",
+      "venueFull": "Hiroshima City University (Hiroshima, Online) (Primary: On-site, Secondary: Online)",
+      "venueUrl": "https://www.hiroshima-cu.ac.jp/aboutus/satellite-campus/",
+      "theme": "Localization, Navigation, Air Traffic Control, Unmanned Aircraft System, GNSS, and generals",
+      "cosponsor": "",
+      "cosponsorType": "",
+      "cosponsors": [],
+      "deadline": "Wed, Oct 14",
+      "isDeadlineClosed": true,
+      "status": "closed",
+      "links": [
+        {
+          "label": "Adv. Program",
+          "url": "https://ken.ieice.org/ken/program/index.php?tgs_regid=ed48a7d76d0ac5e9c292bb771e85d7a658525b127cace8f0cfcb078746af6b28&tgid=IEICE-SANE&lang=eng"
+        },
+        {
+          "label": "Registration Fee",
+          "url": "https://ken.ieice.org/ken/user/index.php?cmd=participation&tgs_regid=ed48a7d76d0ac5e9c292bb771e85d7a658525b127cace8f0cfcb078746af6b28&lang=eng"
+        }
+      ]
+    },
+    {
+      "date": "Thu, Mar 4, 2027 - Fri, Mar 5",
+      "startDate": "2027-03-04",
+      "venueName": "Houzan Hall",
+      "venueFull": "Houzan Hall (Kagoshima, Online) (Primary: On-site, Secondary: Online)",
+      "venueUrl": "https://www.houzanhall.com/",
+      "theme": "Satellite Application and General Issues",
+      "cosponsor": "SAT (Joint)",
+      "cosponsorType": "",
+      "cosponsors": [
+        {
+          "code": "SAT",
+          "fullName": "Technical Committee on Satellite Telecommunications",
+          "hpUrl": "https://ken.ieice.org/ken/program/index.php?tgid=IEICE-SAT&lang=eng",
+          "kenUrl": "https://ken.ieice.org/ken/program/index.php?tgid=IEICE-SAT&lang=eng"
+        }
+      ],
+      "deadline": "Wed, Jan 13",
+      "isDeadlineClosed": false,
+      "status": "open",
+      "links": [
+        {
+          "label": "Registration for presentation",
+          "url": "https://ken.ieice.org/ken/form/index.php?tgs_regid=bd34c62de02d4f34b3198412d5ffc37b6943561293505f47e50aa5a57126a9ab&tgid=IEICE-SANE&lang=eng"
+        },
+        {
+          "label": "Registration Fee",
+          "url": "https://ken.ieice.org/ken/user/index.php?cmd=participation&tgs_regid=bd34c62de02d4f34b3198412d5ffc37b6943561293505f47e50aa5a57126a9ab&lang=eng"
+        }
+      ]
+    }
+  ]
+}
