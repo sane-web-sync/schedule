@@ -1,0 +1,6 @@
+# Local-only scripts, logs, and credentials (never committed)
+local/
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db

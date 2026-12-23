@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
 """
-IEICE SANE Schedule Auto-Fetcher
+IEICE SANE Schedule Fetcher
 Fetches the latest technical meeting schedule from ken.ieice.org,
 resolves co-sponsoring committee homepage URLs, and writes data/schedule.json.
-Uses Python standard library only.
+Uses Python standard library only and respects robots.txt Crawl-delay: 7.
 """
 
 import html
@@ -39,11 +39,6 @@ def fetch_html(url: str) -> str:
     req = urllib.request.Request(
         url,
         headers={
-            "User-Agent": (
-                "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
-                "AppleWebKit/537.36 (KHTML, like Gecko) "
-                "Chrome/131.0.0.0 Safari/537.36"
-            ),
             "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
             "Accept-Language": "ja,en-US;q=0.7,en;q=0.3",
         },
@@ -53,11 +48,25 @@ def fetch_html(url: str) -> str:
         with urllib.request.urlopen(req, timeout=20) as resp:
             return resp.read().decode("utf-8", errors="replace")
     except urllib.error.HTTPError as e:
-        body = e.read(500).decode("utf-8", errors="replace")
         print(f"HTTPError {e.code} for {url}")
-        print(f"Response headers: {dict(e.headers)}")
-        print(f"Response body (first 500 chars): {body}")
         raise
+
+
+def preload_committee_cache(json_path: str) -> None:
+    """Reuse already-resolved committee HP URLs to minimize requests to ken.ieice.org."""
+    if not os.path.exists(json_path):
+        return
+    try:
+        with open(json_path, "r", encoding="utf-8") as f:
+            prev = json.load(f)
+        for ev in prev.get("events", []):
+            for cs in ev.get("cosponsors", []):
+                ken_url = cs.get("kenUrl", "")
+                hp_url = cs.get("hpUrl", "")
+                if ken_url and hp_url and hp_url != ken_url:
+                    _COMMITTEE_HP_CACHE[ken_url] = hp_url
+    except Exception:
+        pass
 
 
 def resolve_committee_hp(ken_url: str) -> str:
@@ -207,17 +216,13 @@ def main():
     base_dir = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
     data_dir = os.path.join(base_dir, "data")
     os.makedirs(data_dir, exist_ok=True)
+    json_path = os.path.join(data_dir, "schedule.json")
 
+    preload_committee_cache(json_path)
     raw_html = fetch_html(SOURCE_URL)
     payload = parse_schedule(raw_html)
 
-    json_path = os.path.join(data_dir, "schedule.json")
-
-    # 既存JSONと events / fiscalYear が同一かチェック（毎月1日は60日停止防止のため強制更新）
-    now_jst = datetime.now(JST)
-    is_monthly_keepalive = (now_jst.day == 1)
-
-    if os.path.exists(json_path) and not is_monthly_keepalive:
+    if os.path.exists(json_path):
         try:
             with open(json_path, "r", encoding="utf-8") as f:
                 prev = json.load(f)
