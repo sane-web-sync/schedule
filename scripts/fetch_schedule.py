@@ -10,13 +10,17 @@ import html
 import json
 import os
 import re
+import time
+import urllib.error
 import urllib.request
 from datetime import datetime, timezone, timedelta
 
 SOURCE_URL = "https://ken.ieice.org/ken/program/index.php?instsoc=IEICE-B&tgid=IEICE-SANE"
 JST = timezone(timedelta(hours=9))
+CRAWL_DELAY_SEC = 7
 
 _COMMITTEE_HP_CACHE = {}
+_LAST_REQUEST_TIME = 0.0
 
 
 def strip_tags(text: str) -> str:
@@ -27,6 +31,11 @@ def strip_tags(text: str) -> str:
 
 
 def fetch_html(url: str) -> str:
+    global _LAST_REQUEST_TIME
+    elapsed = time.monotonic() - _LAST_REQUEST_TIME
+    if _LAST_REQUEST_TIME > 0 and elapsed < CRAWL_DELAY_SEC:
+        time.sleep(CRAWL_DELAY_SEC - elapsed)
+
     req = urllib.request.Request(
         url,
         headers={
@@ -39,8 +48,16 @@ def fetch_html(url: str) -> str:
             "Accept-Language": "ja,en-US;q=0.7,en;q=0.3",
         },
     )
-    with urllib.request.urlopen(req, timeout=20) as resp:
-        return resp.read().decode("utf-8", errors="replace")
+    _LAST_REQUEST_TIME = time.monotonic()
+    try:
+        with urllib.request.urlopen(req, timeout=20) as resp:
+            return resp.read().decode("utf-8", errors="replace")
+    except urllib.error.HTTPError as e:
+        body = e.read(500).decode("utf-8", errors="replace")
+        print(f"HTTPError {e.code} for {url}")
+        print(f"Response headers: {dict(e.headers)}")
+        print(f"Response body (first 500 chars): {body}")
+        raise
 
 
 def resolve_committee_hp(ken_url: str) -> str:
