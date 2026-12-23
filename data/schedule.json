@@ -1,0 +1,151 @@
+{
+  "sourceUrl": "https://ken.ieice.org/ken/program/index.php?instsoc=IEICE-B&tgid=IEICE-SANE",
+  "updatedAt": "2026-12-23 21:37 JST",
+  "fiscalYear": "2026年度",
+  "events": [
+    {
+      "date": "2026年6月17日(水)",
+      "startDate": "2026-06-17",
+      "venueName": "三菱電機株式会社 情報技術総合研究所",
+      "venueFull": "三菱電機株式会社 情報技術総合研究所 (神奈川県, オンライン) （ハイブリッド開催，主：現地開催，副：オンライン開催）",
+      "venueUrl": "https://www.mitsubishielectric.co.jp/corporate/randd/laboratory/information_technology/index.html",
+      "theme": "レーダ，追尾，EW技術及び一般",
+      "cosponsor": "",
+      "cosponsorType": "",
+      "cosponsors": [],
+      "deadline": "4月13日(月)",
+      "isDeadlineClosed": true,
+      "status": "closed",
+      "links": [
+        {
+          "label": "詳細はこちら",
+          "url": "https://www.ieice.org/cs/sane/jpn/202606_shortpaper_poster.pdf"
+        },
+        {
+          "label": "開催プログラム",
+          "url": "https://ken.ieice.org/ken/program/index.php?tgs_regid=d1a071aaf264b30a8f74f8f135709a3b6fd2cb85933ffbc531626f762e579613&tgid=IEICE-SANE"
+        },
+        {
+          "label": "参加費について",
+          "url": "https://ken.ieice.org/ken/user/index.php?cmd=participation&tgs_regid=d1a071aaf264b30a8f74f8f135709a3b6fd2cb85933ffbc531626f762e579613"
+        }
+      ]
+    },
+    {
+      "date": "2026年7月22日(水) - 7月24日(金)",
+      "startDate": "2026-07-22",
+      "venueName": "神戸ポートオアシス",
+      "venueFull": "神戸ポートオアシス (兵庫県, オンライン) （ハイブリッド開催，主：現地開催，副：オンライン開催）",
+      "venueUrl": "http://www.kobeportoasis.jp/",
+      "theme": "リモートセンシング，衛星通信，電波伝搬，一般",
+      "cosponsor": "SAT, AP (併催)",
+      "cosponsorType": "併催",
+      "cosponsors": [
+        {
+          "code": "SAT",
+          "fullName": "衛星通信研究会",
+          "hpUrl": "https://www.ieice.org/cs/sat/jpn/",
+          "kenUrl": "https://ken.ieice.org/ken/program/index.php?tgid=IEICE-SAT"
+        },
+        {
+          "code": "AP",
+          "fullName": "アンテナ・伝播研究会",
+          "hpUrl": "https://www.ieice.org/cs/ap/",
+          "kenUrl": "https://ken.ieice.org/ken/program/index.php?tgid=IEICE-AP"
+        }
+      ],
+      "deadline": "5月13日(水)",
+      "isDeadlineClosed": true,
+      "status": "closed",
+      "links": [
+        {
+          "label": "開催プログラム",
+          "url": "https://ken.ieice.org/ken/program/index.php?tgs_regid=cdbbfcfcc68d48a52f417d9f56e4b76e2cc9429377bff082fc7be64c430ccfa1&tgid=IEICE-SANE"
+        },
+        {
+          "label": "参加費について",
+          "url": "https://ken.ieice.org/ken/user/index.php?cmd=participation&tgs_regid=cdbbfcfcc68d48a52f417d9f56e4b76e2cc9429377bff082fc7be64c430ccfa1"
+        }
+      ]
+    },
+    {
+      "date": "2026年10月15日(木) - 10月16日(金)",
+      "startDate": "2026-10-15",
+      "venueName": "JAXA相模原キャンパス",
+      "venueFull": "JAXA相模原キャンパス (神奈川県, オンライン) （ハイブリッド開催，主：現地開催，副：オンライン開催）",
+      "venueUrl": "https://www.jaxa.jp/about/centers/sagamihara/",
+      "theme": "衛星技術，宇宙科学・応用，及び 一般",
+      "cosponsor": "",
+      "cosponsorType": "",
+      "cosponsors": [],
+      "deadline": "8月14日(金)",
+      "isDeadlineClosed": true,
+      "status": "closed",
+      "links": [
+        {
+          "label": "開催プログラム",
+          "url": "https://ken.ieice.org/ken/program/index.php?tgs_regid=890d76105aad9ddff6ac771610b0229240bb86e2ff50da05a57d403005c6cfd5&tgid=IEICE-SANE"
+        },
+        {
+          "label": "参加費について",
+          "url": "https://ken.ieice.org/ken/user/index.php?cmd=participation&tgs_regid=890d76105aad9ddff6ac771610b0229240bb86e2ff50da05a57d403005c6cfd5"
+        }
+      ]
+    },
+    {
+      "date": "2026年12月17日(木) - 12月18日(金)",
+      "startDate": "2026-12-17",
+      "venueName": "広島市立大学サテライトキャンパス",
+      "venueFull": "広島市立大学サテライトキャンパス (広島県, オンライン) （ハイブリッド開催，主：現地開催，副：オンライン開催）",
+      "venueUrl": "https://www.hiroshima-cu.ac.jp/aboutus/satellite-campus/",
+      "theme": "測位・航法・航空管制，無人機，GNSS，及び一般",
+      "cosponsor": "",
+      "cosponsorType": "",
+      "cosponsors": [],
+      "deadline": "10月14日(水)",
+      "isDeadlineClosed": true,
+      "status": "closed",
+      "links": [
+        {
+          "label": "開催プログラム",
+          "url": "https://ken.ieice.org/ken/program/index.php?tgs_regid=ed48a7d76d0ac5e9c292bb771e85d7a658525b127cace8f0cfcb078746af6b28&tgid=IEICE-SANE"
+        },
+        {
+          "label": "参加費について",
+          "url": "https://ken.ieice.org/ken/user/index.php?cmd=participation&tgs_regid=ed48a7d76d0ac5e9c292bb771e85d7a658525b127cace8f0cfcb078746af6b28"
+        }
+      ]
+    },
+    {
+      "date": "2027年3月4日(木) - 3月5日(金)",
+      "startDate": "2027-03-04",
+      "venueName": "宝山ホール",
+      "venueFull": "宝山ホール (鹿児島県, オンライン) （ハイブリッド開催，主：現地開催，副：オンライン開催）",
+      "venueUrl": "https://www.houzanhall.com/",
+      "theme": "衛星応用技術および一般",
+      "cosponsor": "SAT (併催)",
+      "cosponsorType": "併催",
+      "cosponsors": [
+        {
+          "code": "SAT",
+          "fullName": "衛星通信研究会",
+          "hpUrl": "https://www.ieice.org/cs/sat/jpn/",
+          "kenUrl": "https://ken.ieice.org/ken/program/index.php?tgid=IEICE-SAT"
+        }
+      ],
+      "deadline": "1月13日(水)",
+      "isDeadlineClosed": false,
+      "status": "open",
+      "links": [
+        {
+          "label": "発表申込受付中",
+          "url": "https://ken.ieice.org/ken/form/index.php?tgs_regid=bd34c62de02d4f34b3198412d5ffc37b6943561293505f47e50aa5a57126a9ab&tgid=IEICE-SANE"
+        },
+        {
+          "label": "参加費について",
+          "url": "https://ken.ieice.org/ken/user/index.php?cmd=participation&tgs_regid=bd34c62de02d4f34b3198412d5ffc37b6943561293505f47e50aa5a57126a9ab"
+        }
+      ]
+    }
+  ]
+}
